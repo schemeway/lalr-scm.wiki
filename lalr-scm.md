@@ -7,9 +7,9 @@ As a consequence, it is not written in a fully functional style. In fact, much o
 ## Documentation
 
 * [[New Features]]
-* Portability
-* Defining a parser
-* Parser syntax
+* [[Portability]]
+* [[Defining a parser|Parser Definition]]
+* [[Parser syntax]]
 * GLR Parsing
 * Symbol Index
 * Acknowledgments
