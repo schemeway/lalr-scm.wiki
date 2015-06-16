@@ -1,4 +1,4 @@
-= Portability =
+# Portability
 
 The program has been successfully tested on a number of Scheme interpreters and compilers, including Gambit v4.0, Bigloo 3.0, Chicken 2.6.
 
