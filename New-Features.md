@@ -1,6 +1,4 @@
-# New Features
-
-The most recently implemented features
+The most recently implemented features.
 
 Version *2.4.1*
 
