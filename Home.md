@@ -8,7 +8,7 @@ As a consequence, it is not written in a fully functional style. In fact, much o
 
 ## Documentation
 
-* New Features 
+* [[New Features]]
 * Portability
 * Defining a parser
 * Parser syntax
