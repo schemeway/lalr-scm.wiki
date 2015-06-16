@@ -1,4 +1,4 @@
-# Loading the generator
+## Loading the generator
 
 The `lalr.scm` filesdeclares a macro called `lalr-parser`:
 
