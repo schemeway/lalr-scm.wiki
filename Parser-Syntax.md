@@ -1,5 +1,3 @@
-# Parser syntax
-
 The grammar is specified by first giving the list of terminals and the list of non-terminal definitions. Each non-terminal definition is a list where the first element is the non-terminal and the other elements are the right-hand sides (lists of grammar symbols). In addition to this, each rhs can be followed by a semantic action.
 
 For example, consider the following (yacc) grammar for a very simple expression language:
