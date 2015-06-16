@@ -1,6 +1,6 @@
 ## Loading the generator
 
-The `lalr.scm` filesdeclares a macro called `lalr-parser`:
+The `lalr.scm` files declares a macro called `lalr-parser`:
 
 ```
    (lalr-parser [options] tokens rules ...)
